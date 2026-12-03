@@ -5,6 +5,7 @@ on:
     paths:
       - 'codimension_three_automorphisms.tex'
       - 'README.md'
+      - 'Makefile'
       - 'output/pdf/Automorphisms_of_blowups_codimension_at_least_three.pdf'
       - 'SHA256SUMS.txt'
       - '.github/workflows/reconstruct-pdf.yml'
@@ -33,7 +34,10 @@ jobs:
             for pass in 1 2 3; do
               pdflatex -halt-on-error -interaction=nonstopmode -output-directory="$dir" -jobname=paper "\pdftrailerid{${GITHUB_SHA}}\input{codimension_three_automorphisms.tex}"
             done
-            ! grep -E 'Citation .+ undefined|Reference .+ undefined|There were undefined references|Undefined control sequence|Missing character:' "$dir/paper.log"
+            if grep -E 'Citation .+ undefined|Reference .+ undefined|There were undefined references|Undefined control sequence|Missing character:' "$dir/paper.log"; then
+              echo "The rebuilt manuscript contains unresolved LaTeX diagnostics."
+              exit 1
+            fi
           done
           cmp build-a/paper.pdf build-b/paper.pdf
           pdfinfo build-a/paper.pdf
