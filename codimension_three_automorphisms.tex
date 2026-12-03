@@ -59,10 +59,10 @@ Let $X$ be a smooth complex projective variety and let $Y$ be obtained from $X$ 
 \[
 \begin{aligned}
 &2r+3\le n,\\
-&\text{or } r+3\le n\text{ together with polyhedrality of the exceptional nef cone}.
+&\text{or } r+3\le n\text{ together with polyhedrality of }\operatorname{Nef}(E).
 \end{aligned}
 \]
-for a centre of dimension $r$ in an $n$-fold \cite[Theorem~1.6]{LesieutreLitt2019}.  They left open the intermediate range and asked whether blow-ups along smooth centres of codimension at least three can turn a finite automorphism group into an infinite one \cite[Question~1.8]{LesieutreLitt2019}.
+for a centre of dimension $r$ in a smooth projective $n$-fold, where $E$ is the exceptional divisor \cite[Theorem~1.6]{LesieutreLitt2019}.  They left open the intermediate range and asked whether blow-ups along smooth centres of codimension at least three can turn a finite automorphism group into an infinite one \cite[Question~1.8]{LesieutreLitt2019}.
 
 The argument below uses only the top intersection polynomial on $N^1$.  For a smooth projective $n$-fold $Z$, set
 \[
@@ -88,7 +88,7 @@ The exact multiplicity in \eqref{eq:intro-multiplicity} yields both an explicit 
 
 \section{The Hessian discriminant}
 
-Let $Z$ be a smooth complex projective $n$-fold, $n\ge3$, and put
+Let $Z$ be a smooth complex projective $n$-fold, $n\ge2$, and put
 \[
  V_Z=N^1(Z)_{\R},\qquad \rho(Z)=\dim_{\R}V_Z.
 \]
@@ -105,7 +105,7 @@ If $h=\sum x_iD_i$, then
  \det\Hess(P_Z)
  =\bigl(n(n-1)\bigr)^\rho\Delta_Z.
 \]
-A change of basis multiplies $\Delta_Z$ by a nonzero square.  Hence the zero hypersurface of $\Delta_Z$, and the multiplicity of each real linear factor, are intrinsic.
+When $n=2$, $q_h$ is the usual intersection form and $\Delta_Z$ is a nonzero constant. A change of basis multiplies $\Delta_Z$ by a nonzero square.  Hence the zero hypersurface of $\Delta_Z$, and the multiplicity of each real linear factor, are intrinsic.
 
 \begin{lemma}\label{lem:discriminant}
 The polynomial $\Delta_Z$ is nonzero and homogeneous of degree $(n-2)\rho(Z)$.  Its zero hypersurface is preserved by $\Aut(Z)$, including the multiplicity of every irreducible factor.

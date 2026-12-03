@@ -1,4 +1,6 @@
-PDF=output/pdf/Automorphisms_of_blowups_codimension_at_least_three.pdf
+PDF_DIR=output/pdf
+JOB=Automorphisms_of_blowups_codimension_at_least_three
+PDF=$(PDF_DIR)/$(JOB).pdf
 TEX=codimension_three_automorphisms.tex
 
 .PHONY: all clean
@@ -6,8 +8,8 @@ TEX=codimension_three_automorphisms.tex
 all: $(PDF)
 
 $(PDF): $(TEX)
-	mkdir -p output/pdf
-	latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=Automorphisms_of_blowups_codimension_at_least_three -outdir=output/pdf $(TEX)
+	mkdir -p $(PDF_DIR)
+	latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=$(JOB) -outdir=$(PDF_DIR) $(TEX)
 
 clean:
-	latexmk -C -outdir=output/pdf $(TEX)
+	latexmk -c -jobname=$(JOB) -outdir=$(PDF_DIR) $(TEX)

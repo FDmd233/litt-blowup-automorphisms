@@ -8,7 +8,7 @@ $$
 \pi:Y=\operatorname{Bl}_S X\longrightarrow X
 $$
 
-along a nonempty connected smooth centre of codimension $c\ge 2$, let
+of a smooth complex projective variety of dimension at least two along a nonempty connected smooth centre of codimension $c\ge 2$, let
 
 $$
 W=\pi^*N^1(X)_{\mathbf R}.
@@ -30,6 +30,7 @@ The statements concern smooth complex projective varieties and ordinary blow-ups
 ## Build
 
 ~~~bash
+sha256sum -c SHA256SUMS.txt
 make
 ~~~
 

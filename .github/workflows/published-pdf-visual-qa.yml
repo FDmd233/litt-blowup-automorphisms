@@ -3,6 +3,7 @@ on:
   push:
     branches: [main]
     paths:
+      - SHA256SUMS.txt
       - '.github/workflows/published-pdf-visual-qa.yml'
       - 'output/pdf/Automorphisms_of_blowups_codimension_at_least_three.pdf'
   workflow_dispatch:
@@ -21,7 +22,7 @@ jobs:
         run: |
           set -euo pipefail
           test -s 'output/pdf/Automorphisms_of_blowups_codimension_at_least_three.pdf'
-          sha256sum 'output/pdf/Automorphisms_of_blowups_codimension_at_least_three.pdf'
+          sha256sum --check --strict SHA256SUMS.txt
       - name: Retain exact published PDF bytes
         uses: actions/upload-artifact@v4
         with:
