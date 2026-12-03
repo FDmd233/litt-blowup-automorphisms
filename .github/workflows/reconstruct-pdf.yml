@@ -21,7 +21,7 @@ jobs:
       - name: Install LaTeX and PDF inspection tools
         run: |
           sudo apt-get update -qq
-          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends texlive-latex-recommended texlive-latex-extra texlive-fonts-extra texlive-plain-generic tex-gyre poppler-utils
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends texlive-latex-recommended texlive-latex-extra texlive-fonts-extra texlive-fonts-recommended texlive-plain-generic tex-gyre poppler-utils
       - name: Rebuild twice without overwriting the tracked PDF
         env:
           SOURCE_DATE_EPOCH: '1796265016'
