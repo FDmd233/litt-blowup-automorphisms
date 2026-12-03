@@ -5,7 +5,7 @@ This repository contains a research note on automorphisms of blow-ups of smooth 
 For a blow-up
 
 $$
-\pi:Y=\operatorname{Bl}_S X\longrightarrow X
+\pi:Y=\mathrm{Bl}_S X\longrightarrow X
 $$
 
 of a smooth complex projective variety of dimension at least two along a nonempty connected smooth centre of codimension $c\ge 2$, let

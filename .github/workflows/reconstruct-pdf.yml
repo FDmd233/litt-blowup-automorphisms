@@ -4,6 +4,7 @@ on:
     branches: [main, 'research-revision/geometry-20261203', 'research-revision/formulas-20261203']
     paths:
       - 'codimension_three_automorphisms.tex'
+      - 'README.md'
       - 'output/pdf/Automorphisms_of_blowups_codimension_at_least_three.pdf'
       - 'SHA256SUMS.txt'
       - '.github/workflows/reconstruct-pdf.yml'
