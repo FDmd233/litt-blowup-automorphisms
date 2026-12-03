@@ -16,7 +16,7 @@ $$
 
 The note proves that $W$ occurs in the Hessian discriminant of the top intersection polynomial with exact multiplicity $c-2$. When $c\ge 3$, the stabilizer of this hyperplane is precisely the subgroup obtained by lifting automorphisms of the pair $(X,S)$. This gives an explicit finite-index bound and a uniform descent statement for iterated blow-ups.
 
-As a consequence, a finite sequence of ordinary blow-ups along smooth centres of codimension at least three cannot turn a finite automorphism group into an infinite one when the initial variety is smooth and complex projective. In this setting, the note settles the examples sought in Lesieutre--Litt, Question 1.8.
+As a consequence, a finite sequence of ordinary blow-ups along smooth centres of codimension at least three cannot turn a finite automorphism group into an infinite one when the initial variety is smooth and complex projective. In this setting, the note rules out the examples sought in Lesieutre--Litt, Question 1.8.
 
 ## Manuscript
 

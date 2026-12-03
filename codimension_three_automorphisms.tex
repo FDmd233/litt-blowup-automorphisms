@@ -80,7 +80,7 @@ is a hyperplane in $N^1(Y)_{\R}$.  The key point is the exact factorization orde
 \begin{equation}\label{eq:intro-multiplicity}
  \ord_W(\Delta_Y)=c-2.
 \end{equation}
-Thus codimension three is exactly the first codimension for which the blow-down is recorded by a linear component of the Hessian discriminant.  Automorphisms preserve $\Delta_Y$ up to a nonzero scalar, hence permute these linear components with their multiplicities.  The orbit of $W$ is finite, and its stabilizer turns out to be exactly the subgroup lifted from automorphisms of the pair $(X,S)$.
+For $c\ge3$, $W$ is a linear component of the Hessian discriminant. Because automorphisms preserve $\Delta_Y$ up to a nonzero scalar, they permute its linear components and preserve their multiplicities. The orbit of $W$ is therefore finite. We show that its stabilizer consists exactly of the lifts of automorphisms of $(X,S)$.
 
 Intersection forms have long been used to constrain birational geometry.  In dimension three, Bisi--Cascini--Tasin used the cubic intersection form to obstruct smooth blow-up presentations \cite{BisiCasciniTasin2016}.  More recently, they studied the hypermatrix of the $(n-1)$st derivatives of the full intersection form; in particular, they derived a blow-up expansion and used low-rank exceptional classes to constrain divisorial contractions \cite[Sections~4--5]{BisiCasciniTasin2025}.  The invariant used here is different: it is the determinant of the ordinary Hessian on $N^1$, and the relevant locus is the pullback hyperplane $W$, rather than the exceptional class itself.
 
@@ -107,7 +107,7 @@ If $h=\sum x_iD_i$, then
 \]
 When $n=2$, $q_h$ is the usual intersection form and $\Delta_Z$ is a nonzero constant. A change of basis multiplies $\Delta_Z$ by a nonzero square.  Hence the zero hypersurface of $\Delta_Z$, and the multiplicity of each real linear factor, are intrinsic.
 
-\begin{lemma}\label{lem:discriminant}
+\begin{lemma}\label[lemma]{lem:discriminant}
 The polynomial $\Delta_Z$ is nonzero and homogeneous of degree $(n-2)\rho(Z)$.  Its zero hypersurface is preserved by $\Aut(Z)$, including the multiplicity of every irreducible factor.
 \end{lemma}
 
@@ -146,7 +146,7 @@ Write
 
 We first record the only intersection calculation needed below.
 
-\begin{lemma}\label{lem:push-E}
+\begin{lemma}\label[lemma]{lem:push-E}
 For $1\le j<c$ one has $\pi_*E^j=0$, while
 \[
  \pi_*E^c=(-1)^{c-1}[S].
@@ -362,7 +362,7 @@ Let $X$ be smooth and complex projective.  For any finite sequence of blow-ups o
 \end{corollary}
 
 \begin{remark}\label{rem:scope}
-The proof is numerical except for the nondegeneracy of the Hodge-index form used in \cref{lem:discriminant}.  No dynamical Mordell--Lang input is required.  We have kept the statement over $\C$ in order to isolate the argument from additional characteristic-dependent hypotheses.
+The argument detects the blow-down numerically, using the Hodge-index theorem for nondegeneracy, and then descends automorphisms by the geometry of the blow-up. No dynamical Mordell--Lang input is required. We state the result over $\C$ to avoid additional characteristic-dependent hypotheses.
 \end{remark}
 
 \section*{AI assistance disclosure}
